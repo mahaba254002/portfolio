@@ -291,6 +291,7 @@ img {
 
 
 .eyebrow {
+  font-size: 1.5em;
   color: var(--muted);
   font-weight: 800;
   margin: 0;

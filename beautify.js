@@ -103,7 +103,7 @@ const projectsData = [
     title: "European Real Estate Market Dashboard",
     desc: "A comprehensive data analysis and multi-page Power BI dashboard designed for the European Real Estate Market. It provides strategic insights into property listings, regional price-per-square-meter variations, and rental yields. Includes predictive modeling using Random Forest algorithms to identify primary price drivers.",
     tags: ["Power BI", "Data Analysis", "Data Modeling", "Predictive Modeling", "Business Intelligence"],
-    video: "assets/realEstate.png",
+    video: "assets/realEstate.webp",
     github: "https://github.com/mahaba254002/FP36-Real-Estate-Challenge-Data-Analytics"
   },
   {
@@ -112,7 +112,7 @@ const projectsData = [
     <br><br>
     The system utilizes a Star Schema data model with automated relationship mapping between Products, Customers, Geography, and Time to deliver accurate, real-time insights into business health.`,
     tags: ["Power BI ", "DAX ", "Data Modeling ", "Business Intelligence ", "Power Query "],
-    video: "assets/dashboard.png",
+    video: "assets/dashboard.webp",
     github: "https://github.com/mahaba254002/Sales-Dashboard-Power-BI"
   },
   {
@@ -126,7 +126,7 @@ const projectsData = [
     title: "Watchify - AI Movie Recommendation System",
     desc: "A full-stack content recommendation platform powered by machine learning. Built with Next.js and TypeScript frontend featuring a modern glassmorphic UI, and a FastAPI Python backend utilizing content-based filtering algorithms. The system computes cosine similarity across movie plots, genres, and cast data using Scikit-learn and Pandas to deliver precise, personalized recommendations. Features include real-time search, responsive design, and an immersive media browsing interface.",
     tags: ["Next.js", "TypeScript", "Python", "FastAPI", "Scikit-learn", "Pandas", "Machine Learning"],
-    video: "assets/movie recommendation.mp4",
+    video: "assets/movie-recommendation.mp4",
     github: "https://github.com/mahaba254002/Watchify"
   }
 ];
@@ -172,7 +172,7 @@ $$('.proj-item').forEach((item, index) => {
         let type = "video/mp4";
         if (data.video.endsWith('.mov')) type = "video/quicktime";
         pVideo.innerHTML = `
-              <video controls controlsList="nodownload" disablePictureInPicture style="width: 100%; border-radius: 8px;">
+              <video controls preload="metadata" playsinline controlsList="nodownload" disablePictureInPicture style="width: 100%; border-radius: 8px;">
                   <source src="${data.video}" type="${type}">
                   Your browser does not support the video tag.
               </video>`;
