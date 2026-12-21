@@ -60,38 +60,51 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero wrap" id="about">
-      <div class="hero__text">
-        <img class="avatar" src="assets/profilePhoto.webp" alt="Bakari Salim Mahaba" width="120" height="120">
+      <aside class="profile" aria-label="Profile">
+        <img src="assets/profilePhoto.webp" alt="Bakari Salim Mahaba" width="320" height="320">
         <h1>Bakari Salim Mahaba</h1>
         <p class="role">Data Science · Applied AI · Networking and Cloud Security</p>
+        <p class="profile__loc"><span class="dot on"></span>Nairobi, Kenya</p>
+        <div class="profile__social">
+          <a href="https://www.linkedin.com/in/mahaba-salim/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+          <a href="https://github.com/mahaba254002" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 2.8 5.6 3.1 5.6 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        </div>
+      </aside>
+
+      <div class="about">
+        <p class="eyebrow">About</p>
+        <h2>Data, AI and secure networks</h2>
         <p class="lead">Computer Science graduate (Data Science) with a peer-reviewed publication in machine learning.
           Through internships at Teleperformance Malaysia and the Wakf Commissioners of Kenya, I have delivered AI agents,
           workflow automation and data management solutions. I am seeking an MSc in Data Science, Applied AI,
           Computer Science, Information Technology or Networking, as well as roles in data, AI and network security.</p>
-        <p class="eyebrow status"><span class="dot on"></span>Nairobi, Kenya · open to MSc programmes and roles</p>
         <div class="actions">
           <a class="btn btn--primary" href="#projects">View projects</a>
           <a class="btn" href="#contact">Contact</a>
         </div>
-      </div>
-
-      <div class="hero__side">
-        <figure class="term" aria-label="Router configuration from lab 03">
-          <div class="term__bar"><i></i><i></i><i></i><span>R2 · console</span></div>
-          <pre class="term__body" id="term"></pre>
-          <figcaption class="term__foot"><span>Lab 03 · static and OSPF routing</span><a href="https://github.com/mahaba254002/networking-security-labs" target="_blank" rel="noopener">Open labs ↗</a></figcaption>
-        </figure>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>BSc Computer Science (Data Science), Albukhary International University, 2026</dd></div>
+          <div><dt>Experience</dt><dd>AI intern, Teleperformance Malaysia · Data management intern, Wakf Commissioners of Kenya</dd></div>
+          <div><dt>Research</dt><dd>Journal of Soft Computing and Data Mining, 2025 · 98.46% accuracy</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- FOCUS -->
     <section class="wrap sec">
       <h2 class="h">Focus</h2>
+      <div class="focus-split">
       <div class="focus">
         <article class="fcard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><h3>Networking</h3><p>VLANs, inter-VLAN routing, DHCP, OSPF, NAT and ACLs, built and documented in Packet Tracer.</p></article>
         <article class="fcard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/></svg><h3>Security</h3><p>Device hardening, Nmap reconnaissance and Wireshark traffic analysis in an isolated lab.</p></article>
         <article class="fcard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6.2 9.5 4.3 4.3 0 0 0 7 18Z"/></svg><h3>Cloud</h3><p>Linux, AWS and Azure fundamentals, with Docker for packaging and running services.</p></article>
         <article class="fcard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg><h3>Data &amp; AI</h3><p>Machine learning, computer vision, AI agents and dashboards that support real decisions.</p></article>
+      </div>
+        <figure class="term" aria-label="Router configuration from lab 03">
+          <div class="term__bar"><i></i><i></i><i></i><span>R2 · console</span></div>
+          <pre class="term__body" id="term"></pre>
+          <figcaption class="term__foot"><span>Lab 03 · static and OSPF routing</span><a href="https://github.com/mahaba254002/networking-security-labs" target="_blank" rel="noopener">Open labs ↗</a></figcaption>
+        </figure>
       </div>
     </section>
 
