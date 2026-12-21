@@ -1192,3 +1192,8 @@ body.theme-light .msg-agent {
     transform: translate(-50%, -50%) scale(0.9);
   }
 }
+/* experience bullets and plain text links */
+.tl-points { margin: 0; padding-left: 18px; color: var(--muted); }
+.tl-points li { margin: 4px 0; }
+.text-link { display: inline-block; margin-top: 6px; font-size: 0.85rem; color: var(--accent); text-decoration: none; }
+.text-link:hover { text-decoration: underline; }

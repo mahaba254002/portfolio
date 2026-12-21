@@ -94,6 +94,20 @@ $('#highContrastToggle')?.addEventListener('click', () => document.body.classLis
 // ====== PROJECT DETAILS MODAL ======
 const projectsData = [
   {
+    title: "Networking & Security Labs",
+    desc: "A set of documented networking and security labs. Each lab has a topology, an addressing table, the full device configurations, verification steps and troubleshooting notes. Topics: subnetting, VLANs and inter-VLAN routing, DHCP and DNS, static and OSPF routing, access control lists, NAT and PAT, SSH device hardening, network scanning with Nmap in an isolated lab, and traffic analysis with Wireshark.",
+    tags: ["Cisco IOS", "Packet Tracer", "OSPF", "ACLs", "Nmap", "Wireshark", "Kali Linux"],
+    video: "assets/networking.svg",
+    github: "https://github.com/mahaba254002/networking-security-labs"
+  },
+  {
+    title: "QuantBench",
+    desc: "A local research workbench for quantitative trading signals. It generates candidate signals, runs simulations, checks them against quality and correlation rules, and tracks each one from idea to submission. Built with a FastAPI backend, a React frontend and machine learning models that predict which ideas are worth testing.",
+    tags: ["Python", "FastAPI", "React", "Machine Learning", "Automation"],
+    video: "assets/quantbench.svg",
+    github: "https://github.com/mahaba254002/QuantBench"
+  },
+  {
     title: "Automated Data Entry System",
     desc: "A streamlined automation solution that fetches data from Excel sheets, performs preprocessing and data wrangling, and automatically fills the data into the client platform. Designed to eliminate repetitive manual input, reduce errors, and improve workflow efficiency through intelligent form handling.",
     tags: ["Data Entry", "Automation", "Data Wrangling"],
@@ -120,14 +134,14 @@ const projectsData = [
     desc: "An intelligent food recognition system that identifies 17 traditional Malaysian dishes in real-time. Leveraging YOLO models, it provides fast and accurate classification for cultural food identification.",
     tags: ["Roboflow", "Python", "YoloV12", "YoloV11", "PyTorch"],
     video: "assets/Demo_Malaysian_Food_Detection.mp4",
-    github: "https://github.com/mahaba254002/RasaVIsion---Malaysian-Food-Recognition-System"
+    github: "https://github.com/mahaba254002/rasavision-food-recognition"
   },
   {
     title: "Watchify - AI Movie Recommendation System",
     desc: "A full-stack content recommendation platform powered by machine learning. Built with Next.js and TypeScript frontend featuring a modern glassmorphic UI, and a FastAPI Python backend utilizing content-based filtering algorithms. The system computes cosine similarity across movie plots, genres, and cast data using Scikit-learn and Pandas to deliver precise, personalized recommendations. Features include real-time search, responsive design, and an immersive media browsing interface.",
     tags: ["Next.js", "TypeScript", "Python", "FastAPI", "Scikit-learn", "Pandas", "Machine Learning"],
     video: "assets/movie-recommendation.mp4",
-    github: "https://github.com/mahaba254002/Watchify"
+    github: "https://github.com/mahaba254002/Movie-Recommendation-System"
   }
 ];
 
