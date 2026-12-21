@@ -72,7 +72,9 @@ h1 span{color:var(--cyan);display:block}
 @keyframes glitch{0%{text-shadow:2px 0 var(--mag),-2px 0 var(--cyan)}50%{text-shadow:-2px 0 var(--mag),2px 0 var(--cyan);transform:translateX(1px)}100%{text-shadow:0 0 24px rgba(0,240,255,.35)}}
 .role{color:var(--mag);letter-spacing:2.5px;font-size:13px;font-weight:700}
 .role i{color:var(--line2);font-style:normal}
-.lead{margin:20px 0 28px;max-width:600px;color:var(--txt)}
+.lead{margin:20px 0 16px;max-width:600px;color:var(--txt)}
+.loc{display:flex;align-items:center;gap:8px;margin-bottom:28px;font-size:14px;color:var(--mute)}
+.loc svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-block;padding:11px 20px;border:1px solid var(--cyan);color:var(--cyan);background:transparent;text-decoration:none;font:600 14px 'JetBrains Mono',monospace;cursor:pointer;clip-path:var(--cut);transition:.2s}
 .btn:hover{background:rgba(0,240,255,.1);box-shadow:var(--glow)}
