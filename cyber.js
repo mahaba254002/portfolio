@@ -47,25 +47,27 @@
       tags: ['Power BI', 'DAX', 'Power Query', 'Star Schema'],
       github: 'https://github.com/mahaba254002/Sales-Dashboard-Power-BI' },
   ];
-  const catName = { security: 'networking & security', ai: 'ai & ml', data: 'data & bi' };
+  const catName = { security: 'Networking and security', ai: 'AI and ML', data: 'Data and BI' };
+  const PLAY = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l11-7Z"/></svg>';
 
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
   const grid = $('#pgrid');
-  projects.forEach((p, i) => {
-    const card = el('button', 'pcard reveal'); card.type = 'button'; card.dataset.cat = p.cat; card.dataset.i = i;
+  projects.forEach(p => {
+    const card = el('button', 'pcard'); card.type = 'button'; card.dataset.cat = p.cat;
     card.setAttribute('aria-label', `Open ${p.title}`);
     const media = el('div', 'pcard__media');
     const img = el('img'); img.src = p.img; img.alt = ''; img.loading = 'lazy'; media.append(img);
     if (p.video) {
       const v = el('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'none'; v.src = p.video; media.append(v);
-      media.append(el('span', 'pcard__play', '▶ DEMO'));
+      const tag = el('span', 'pcard__demo'); tag.insertAdjacentHTML('beforeend', PLAY); tag.append('Demo'); media.append(tag);
       card.addEventListener('mouseenter', () => { if (reduce) return; v.play().then(() => card.classList.add('is-playing')).catch(() => {}); });
       card.addEventListener('mouseleave', () => { v.pause(); card.classList.remove('is-playing'); });
     }
-    const st = el('span', 'pcard__status', '● ' + p.status); st.style.color = p.status === 'ACTIVE' ? 'var(--green)' : 'var(--cyan)'; media.append(st);
+    const active = p.status === 'ACTIVE';
     const body = el('div', 'pcard__body');
-    body.append(el('h3', '', p.title), el('p', '', p.short));
-    const chips = el('div', 'chips'); p.tags.slice(0, 3).forEach(t => chips.append(el('span', '', t))); body.append(chips);
+    const meta = el('p', 'pcard__meta');
+    meta.append(el('span', active ? 'dot on' : 'dot'), (active ? 'In progress' : 'Complete') + ' · ' + catName[p.cat]);
+    body.append(meta, el('h3', '', p.title), el('p', '', p.short), el('p', 'tags', p.tags.slice(0, 3).join(' · ')));
     card.append(media, body);
     card.addEventListener('click', () => openModal(p));
     grid.append(card);
@@ -73,7 +75,7 @@
 
   // filters
   $$('.chip[data-filter]').forEach(b => b.addEventListener('click', () => {
-    $$('.chip[data-filter]').forEach(x => x.classList.toggle('is-on', x === b));
+    $$('.chip[data-filter]').forEach(x => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b); });
     const f = b.dataset.filter;
     $$('.pcard').forEach(c => c.classList.toggle('is-hidden', f !== 'all' && c.dataset.cat !== f));
   }));
@@ -87,12 +89,12 @@
       const v = el('video'); v.controls = true; v.playsInline = true; v.preload = 'metadata'; v.poster = p.img; v.src = p.video;
       v.setAttribute('controlsList', 'nodownload'); m.append(v);
     } else { const i = el('img'); i.src = p.img; i.alt = p.title; m.append(i); }
-    $('#mCat').textContent = '// ' + catName[p.cat];
+    $('#mCat').textContent = catName[p.cat];
     $('#mTitle').textContent = p.title;
     $('#mDesc').textContent = p.desc;
-    const t = $('#mTags'); t.replaceChildren(...p.tags.map(x => el('span', '', x)));
+    $('#mTags').textContent = p.tags.join(' · ');
     const l = $('#mLinks'); l.replaceChildren();
-    if (p.github) { const a = el('a', 'btn btn--fill', 'view_on_github ↗'); a.href = p.github; a.target = '_blank'; a.rel = 'noopener'; l.append(a); }
+    if (p.github) { const a = el('a', 'btn btn--primary', 'View on GitHub ↗'); a.href = p.github; a.target = '_blank'; a.rel = 'noopener'; l.append(a); }
     modal.hidden = false; document.body.style.overflow = 'hidden'; $('#mClose').focus();
   }
   function closeModal() {
@@ -102,18 +104,17 @@
   modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
 
-  // ---------- terminal typing ----------
-  const P = '<span class="g">mahaba@kali</span>:<span class="c">~</span>$ ';
+  // ---------- terminal: real config from networking-security-labs, lab 03, Configurations/R2.txt ----------
+  const P = '<span class="p">R2#</span> ';
   const lines = [
-    [P, 'whoami'], ['', 'Bakari Salim Mahaba'],
-    [P, 'cat focus.txt'],
-    ['', '<span class="m">[+]</span> networking : VLANs, OSPF, ACLs, NAT'],
-    ['', '<span class="m">[+]</span> security   : Nmap, Wireshark, hardening'],
-    ['', '<span class="m">[+]</span> cloud      : AWS, Azure, Linux'],
-    ['', '<span class="m">[+]</span> data &amp; ai  : Python, ML, SQL'],
-    [P, 'nmap -sV career'],
-    ['', '<span class="d">PORT     STATE  SERVICE</span>'],
-    ['', '443/tcp  <span class="g">open</span>   opportunities'],
+    [P, 'show running-config | section router ospf'],
+    ['', '<span class="k">router ospf</span> 1'],
+    ['', ' <span class="k">router-id</span> <span class="v">2.2.2.2</span>'],
+    ['', ' <span class="k">passive-interface</span> GigabitEthernet0/2'],
+    ['', ' <span class="k">network</span> <span class="v">10.0.12.0 0.0.0.3</span> area 0'],
+    ['', ' <span class="k">network</span> <span class="v">10.0.23.0 0.0.0.3</span> area 0'],
+    ['', ' <span class="k">network</span> <span class="v">192.168.2.0 0.0.0.255</span> area 0'],
+    ['', '<span class="c">! G0/2 faces the LAN, so no OSPF hellos go out there</span>'],
   ];
   const term = $('#term');
   const done = () => { term.insertAdjacentHTML('beforeend', P + '<span class="cursor"></span>'); };
@@ -123,34 +124,16 @@
     const next = () => {
       if (li >= lines.length) return done();
       const [p, t] = lines[li++];
-      if (!p) { term.insertAdjacentHTML('beforeend', t + '\n'); return setTimeout(next, 120); }
+      if (!p) { term.insertAdjacentHTML('beforeend', t + '\n'); return setTimeout(next, 90); }
       term.insertAdjacentHTML('beforeend', p);
       const span = el('span'); term.append(span); let k = 0;
-      const type = () => { if (k < t.length) { span.textContent += t[k++]; setTimeout(type, 45); } else { term.append('\n'); setTimeout(next, 280); } };
+      const type = () => { if (k < t.length) { span.textContent += t[k++]; setTimeout(type, 32); } else { term.append('\n'); setTimeout(next, 320); } };
       type();
     };
-    setTimeout(next, 500);
+    setTimeout(next, 600);
   }
 
-  // ---------- counters + reveal ----------
-  $$('.sec, .stats, .paper').forEach(s => s.classList.add('reveal'));
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('is-in');
-    $$('[data-count]', e.target).forEach(n => {
-      const to = +n.dataset.count; let v = 0;
-      const step = () => { v++; n.textContent = String(v).padStart(2, '0'); if (v < to) setTimeout(step, 90); };
-      if (!n.dataset.done) { n.dataset.done = 1; reduce ? n.textContent = String(to).padStart(2, '0') : step(); }
-    });
-    io.unobserve(e.target);
-  }), { threshold: .12 });
-  $$('.reveal').forEach(n => io.observe(n));
-
   // ---------- nav ----------
-  const nav = $('#nav'); let lastY = scrollY;
-  addEventListener('scroll', () => {
-    const y = scrollY; nav.classList.toggle('is-hidden', y > lastY && y > 200); lastY = y;
-  }, { passive: true });
   const links = $$('.nav__links a');
   const secObs = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
