@@ -4,7 +4,35 @@
   --glow:0 0 22px rgba(0,240,255,.35);
   --cut:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
 }
+/* light theme: same layout, daylight palette, effects toned down */
+[data-theme="light"]{
+  --bg:#f4f7fb; --bg2:#eaf0f7; --panel:#ffffff; --line:#d5deea; --line2:#b9c7da;
+  --cyan:#0077b6; --green:#0a8f3c; --mag:#c2187a; --txt:#22324a; --mute:#5a6b85; --white:#0b1424;
+  --glow:0 0 0 transparent;
+}
+[data-theme="light"] .fx-scan{display:none}
+[data-theme="light"] .fx-grid{opacity:.5}
+[data-theme="light"] .nav{background:rgba(244,247,251,.85)}
+[data-theme="light"] h1{text-shadow:none}
+[data-theme="light"] .btn--fill,[data-theme="light"] .chip.is-on{color:#fff}
+[data-theme="light"] .btn--fill:hover{background:var(--white);color:#fff}
+[data-theme="light"] .term{background:#0b1122;border-color:#0b1122}
+[data-theme="light"] .term__body{color:#c9d6ea}
+[data-theme="light"] .term .g{color:#39ff14}[data-theme="light"] .term .c{color:#00f0ff}
+[data-theme="light"] .term .m{color:#ff2bd6}[data-theme="light"] .term .d{color:#7488a8}
+[data-theme="light"] .pcard__media::after{background:linear-gradient(180deg,transparent 60%,rgba(11,20,36,.35))}
+[data-theme="light"] .pcard__play,[data-theme="light"] .pcard__status,[data-theme="light"] .photo__label{background:rgba(255,255,255,.92)}
+[data-theme="light"] .modal{background:rgba(11,20,36,.55)}
+[data-theme="light"] .photo__c{filter:none}
+[data-theme="light"] ::selection{color:#fff}
+
 *{box-sizing:border-box;margin:0;padding:0}
+.theme-btn{margin-left:20px;width:34px;height:34px;display:inline-grid;place-items:center;background:transparent;border:1px solid var(--line2);color:var(--cyan);cursor:pointer;vertical-align:middle;transition:.2s}
+.theme-btn:hover{border-color:var(--cyan);box-shadow:var(--glow)}
+.theme-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.theme-btn .ico-moon{display:none}
+[data-theme="light"] .theme-btn .ico-sun{display:none}
+[data-theme="light"] .theme-btn .ico-moon{display:block}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--txt);font:15px/1.65 'JetBrains Mono',ui-monospace,monospace;overflow-x:hidden}
 img{max-width:100%;display:block}
@@ -204,3 +232,4 @@ h1 span{color:var(--cyan);display:block}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+[data-theme="light"] .clink img[src*="github"]{filter:invert(.85)}

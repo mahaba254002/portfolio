@@ -160,5 +160,15 @@
   tog.addEventListener('click', () => { const o = menu.classList.toggle('is-open'); tog.setAttribute('aria-expanded', o); });
   links.forEach(a => a.addEventListener('click', () => { menu.classList.remove('is-open'); tog.setAttribute('aria-expanded', false); }));
 
+  // ---------- theme ----------
+  const root = document.documentElement, tbtn = $('#themeBtn');
+  const syncBtn = () => tbtn.setAttribute('aria-label', root.dataset.theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+  syncBtn();
+  tbtn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    root.dataset.theme = next; syncBtn();
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
   $('#year').textContent = new Date().getFullYear();
 })();
