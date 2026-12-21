@@ -169,8 +169,8 @@ h1 span{color:var(--cyan);display:block}
 /* stack */
 .stack{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 40px}
 .stack__group h3{color:var(--green);font-size:13px;font-weight:500;margin-bottom:12px}
-.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.tools span{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 16px;background:var(--panel);border:1px solid var(--line);font-size:14px;line-height:1.3;transition:color .15s ease}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tools span{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--panel);border:1px solid var(--line);font-size:14px;line-height:1.3;transition:color .15s ease}
 .tools span:hover{color:var(--white)}
 .tools img{width:20px;height:20px;object-fit:contain;flex:none}
 
