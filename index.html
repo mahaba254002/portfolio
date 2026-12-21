@@ -1,541 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+  <!-- apply saved theme before paint to avoid a flash -->
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WGFDRLBB');</script>
-  <!-- End Google Tag Manager -->
-
-  <meta charset="UTF-8" />
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1" />
-  <title>Bakari Salim Mahaba • Data & AI · Networking · Cloud Security</title>
-  <meta name="description"
-    content="Bakari Salim Mahaba: Computer Science graduate (Data Science), published ML researcher, seeking MSc study and roles in data science, applied AI, networking and cloud security." />
-
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WGFDRLBB');</script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JSJ7Z5T4R1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JSJ7Z5T4R1');</script>
 
-    gtag('config', 'G-JSJ7Z5T4R1');
-  </script>
-
-
-  <!-- Fonts (with system fallbacks if offline) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bakari Salim Mahaba • Data & AI · Networking · Cloud Security</title>
+  <meta name="description" content="Bakari Salim Mahaba: Computer Science graduate (Data Science), published ML researcher, seeking MSc study and roles in data science, applied AI, networking and cloud security.">
   <link rel="canonical" href="https://mahaba254002.github.io/portfolio/">
   <link rel="icon" type="image/png" href="favicon.png">
-  <meta name="theme-color" content="#0b0b0f">
+  <meta name="theme-color" content="#05070d">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Bakari Salim Mahaba | Data & AI · Networking · Cloud Security">
   <meta property="og:description" content="Data and AI background, now focused on secure networks and cloud systems. Projects, experience and publications.">
   <meta property="og:url" content="https://mahaba254002.github.io/portfolio/">
   <meta property="og:image" content="https://mahaba254002.github.io/portfolio/assets/profilePhoto.png">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Bakari Salim Mahaba | Data & AI · Networking · Cloud Security">
-  <meta name="twitter:image" content="https://mahaba254002.github.io/portfolio/assets/profilePhoto.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bakari Salim Mahaba","jobTitle":"Data & AI · Networking · Cloud Security","url":"https://mahaba254002.github.io/portfolio/","image":"https://mahaba254002.github.io/portfolio/assets/profilePhoto.png","sameAs":["https://www.linkedin.com/in/mahaba-salim/","https://github.com/mahaba254002"]}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/profilePhoto.webp">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="cyber.css">
 </head>
 
-<body class="theme-dark">
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGFDRLBB"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGFDRLBB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="fx-grid" aria-hidden="true"></div>
+  <div class="fx-scan" aria-hidden="true"></div>
 
-  <!-- Top nav (centered) that hides on scroll down and shows on scroll up) -->
-  <header class="top-nav" role="banner" aria-label="Primary">
-    <nav class="top-nav__inner" aria-label="Section navigation">
-      <a href="#about" class="nav-icon" title="About" aria-label="About" data-nav>
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-5.33 0-8 2.67-8 5v1h16v-1c0-2.33-2.67-5-8-5Z" />
-        </svg>
-      </a>
-      <a href="#experience" class="nav-icon" title="Experience" aria-label="Experience" data-nav>
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M4 7h16v2H4Zm0 4h10v2H4Zm0 4h16v2H4Z" />
-        </svg>
-      </a>
-      <a href="#projects" class="nav-icon" title="Projects" aria-label="Projects" data-nav>
-        <!-- Folder Icon -->
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z" />
-        </svg>
-      </a>
-      <a href="#education" class="nav-icon" title="Education" aria-label="Education" data-nav>
-        <!-- Hat Icon -->
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
-        </svg>
-      </a>
-      <a href="#publications" class="nav-icon" title="Publications" aria-label="Publications" data-nav>
-        <!-- Book Icon -->
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path
-            d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z" />
-        </svg>
-      </a>
-      <a href="#tools" class="nav-icon" title="Tools" aria-label="Tools" data-nav>
-        <!-- Tools/Settings Icon -->
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z" />
-        </svg>
-      </a>
-      <button class="nav-icon" id="toggleTheme" title="Toggle theme" aria-label="Toggle theme">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 2a1 1 0 0 1 1 1 8 8 0 1 0 8 8 1 1 0 0 1 1-1 10 10 0 1 1-10-10Z" />
-        </svg>
-      </button>
-    </nav>
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a href="#top" class="logo" aria-label="Home">&lt;BSM<span>/</span>&gt;</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav__links" id="navLinks" aria-label="Sections">
+        <a href="#about">./about</a>
+        <a href="#experience">./experience</a>
+        <a href="#projects">./projects</a>
+        <a href="#research">./research</a>
+        <a href="#stack">./stack</a>
+        <a href="#contact" class="nav__cta">./contact</a>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        </button>
+      </nav>
+    </div>
   </header>
 
-
-  <div class="layout">
-    <!-- Left sticky profile panel -->
-    <aside class="left-rail" aria-label="Profile">
-      <div class="profile-card">
-        <div class="avatar">
-          <img src="assets/profilePhoto.webp" alt="Bakari Salim Mahaba" />
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero wrap" id="about">
+      <div class="hero__text">
+        <h1 class="glitch" data-text="BAKARI SALIM MAHABA">BAKARI SALIM <span>MAHABA</span></h1>
+        <p class="role">DATA &amp; AI <i>//</i> NETWORKING <i>//</i> CLOUD SECURITY</p>
+        <p class="lead">Computer Science graduate (Data Science) with a peer-reviewed publication in machine learning.
+          Through internships at Teleperformance Malaysia and the Wakf Commissioners of Kenya, I have delivered AI agents,
+          workflow automation and data management solutions. I am seeking an MSc in Data Science, Applied AI,
+          Computer Science, Information Technology or Networking, as well as roles in data, AI and network security.</p>
+        <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Nairobi, Kenya</p>
+        <div class="hero__cta">
+          <a class="btn btn--fill" href="#projects">view_projects()</a>
+          <a class="btn" href="#contact">contact --me</a>
+          <a class="btn btn--ghost" href="https://github.com/mahaba254002" target="_blank" rel="noopener">github ↗</a>
         </div>
-        <div class="identity">
-          <h1 class="name">Bakari Salim Mahaba</h1>
-          <p class="role">Data & AI • Networking • Cloud Security</p>
-          <p class="role">Nairobi, Kenya</p>
-        </div>
-        <div class="socials" aria-label="Social links">
-          <a href="https://www.linkedin.com/in/mahaba-salim/" aria-label="LinkedIn" class="social social-linkedin">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin"
-              viewBox="0 0 16 16">
-              <path
-                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
-            </svg>
-          </a>
-          <a href="https://github.com/mahaba254002" aria-label="GitHub" class="social">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2c-3.34.73-4.04-1.6-4.04-1.6a3.2 3.2 0 0 0-1.34-1.76c-1.09-.74.08-.73.08-.73a2.5 2.5 0 0 1 1.83 1.23 2.53 2.53 0 0 0 3.46 1 2.53 2.53 0 0 1 .76-1.6C7.1 16.7 4.33 15.7 4.33 11.3a4.69 4.69 0 0 1 1.25-3.24 4.36 4.36 0 0 1 .12-3.2s1.02-.33 3.34 1.24a11.5 11.5 0 0 1 6.08 0c2.32-1.57 3.34-1.24 3.34-1.24a4.36 4.36 0 0 1 .12 3.2 4.69 4.69 0 0 1 1.25 3.24c0 4.42-2.77 5.4-5.42 5.7a2.83 2.83 0 0 1 .8 2.2v3.27c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z" />
-            </svg>
-          </a>
-        </div>
-        <div class="cta-row">
-          <a href="#contact" class="btn btn-primary">Contact</a>
-        </div>
-        <p class="bio">I build data and AI systems, and I am learning to run them on secure networks and cloud.</p>
-
       </div>
-    </aside>
 
+      <div class="hero__side">
+        <div class="photo">
+          <img src="assets/profilePhoto.webp" alt="Bakari Salim Mahaba" width="320" height="320">
+          <span class="photo__c tl"></span><span class="photo__c tr"></span><span class="photo__c bl"></span><span class="photo__c br"></span>
+        </div>
+        <div class="term" aria-label="Terminal">
+          <div class="term__bar"><i></i><i></i><i></i><span>mahaba@kali: ~</span></div>
+          <pre class="term__body" id="term"></pre>
+        </div>
+      </div>
+    </section>
 
-    <!-- Right scrollable content -->
-    <main class="content" id="content" tabindex="-1">
-      <!-- ABOUT -->
-      <section id="about" class="section">
-        <p class="eyebrow">ABOUT</p>
-        <h2 class="hero-title"><span>DATA</span> & CLOUD</h2>
-        <p class="lead">
-          I am a Computer Science graduate (Data Science) with a peer-reviewed publication in machine
-          learning. Through internships at Teleperformance Malaysia and the Wakf Commissioners of Kenya,
-          I have delivered AI agents, workflow automation and data management solutions. I am seeking an
-          MSc in Data Science, Applied AI, Computer Science, Information Technology or Networking, as well
-          as roles in data, AI and network security.
-        </p>
-        <div class="stats">
-          <div class="stat">
-            <div class="stat-value" data-count-to="2">0</div>
-            <div class="stat-label">Internships</div>
+    <!-- FOCUS -->
+    <section class="wrap sec">
+      <h2 class="h"><small>00</small>FOCUS AREAS</h2>
+      <div class="focus">
+        <article class="fcard"><span class="fcard__ico">⌁</span><h3>Networking</h3><p>VLANs, inter-VLAN routing, DHCP, OSPF, NAT and ACLs, built and documented in Packet Tracer.</p></article>
+        <article class="fcard"><span class="fcard__ico">⛨</span><h3>Security</h3><p>Device hardening, Nmap reconnaissance and Wireshark traffic analysis in an isolated lab.</p></article>
+        <article class="fcard"><span class="fcard__ico">☁</span><h3>Cloud</h3><p>Linux, AWS and Azure fundamentals, with Docker for packaging and running services.</p></article>
+        <article class="fcard"><span class="fcard__ico">◈</span><h3>Data &amp; AI</h3><p>Machine learning, computer vision, AI agents and dashboards that support real decisions.</p></article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="wrap sec" id="experience">
+      <h2 class="h"><small>01</small>EXPERIENCE</h2>
+      <ol class="tl">
+        <li>
+          <div class="tl__time">Apr – Jun 2026</div>
+          <div class="tl__body">
+            <h3>Data Management Intern</h3>
+            <p class="tl__org">Wakf Commissioners of Kenya</p>
+            <ul>
+              <li>Digitised physical records into structured databases, making them faster to find and use.</li>
+              <li>Maintained institutional data to keep it accurate and compliant with record-keeping standards.</li>
+              <li>Produced analytical reports to support departmental decisions.</li>
+            </ul>
           </div>
-          <div class="stat">
-            <div class="stat-value" data-count-to="1">0</div>
-            <div class="stat-label">Journal Publication</div>
+        </li>
+        <li>
+          <div class="tl__time">2025 – 2026</div>
+          <div class="tl__body">
+            <h3>Artificial Intelligence Intern</h3>
+            <p class="tl__org">Teleperformance Malaysia</p>
+            <ul>
+              <li>Built business workflows with Power Automate, Office Scripts and Python, reducing manual work for client departments.</li>
+              <li>Developed and fine-tuned AI agents and connected them to department ERP systems.</li>
+              <li>Worked with stakeholders to turn business requirements into AI-driven solutions.</li>
+            </ul>
           </div>
-          <div class="stat">
-            <div class="stat-value" data-count-to="8">0</div>
-            <div class="stat-label">Projects Built</div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="wrap sec" id="projects">
+      <h2 class="h"><small>02</small>PROJECTS</h2>
+      <div class="filters" role="tablist" aria-label="Filter projects">
+        <button class="chip is-on" data-filter="all">all</button>
+        <button class="chip" data-filter="security">networking &amp; security</button>
+        <button class="chip" data-filter="ai">ai &amp; ml</button>
+        <button class="chip" data-filter="data">data &amp; bi</button>
+      </div>
+      <div class="pgrid" id="pgrid"></div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="wrap sec" id="research">
+      <h2 class="h"><small>03</small>RESEARCH</h2>
+      <article class="paper">
+        <div class="paper__meta"><span class="badge">PEER-REVIEWED</span><span>Dec 2025 · Co-author</span></div>
+        <h3>Enhancing Diagnostic Accuracy for Breast Cancer Using Classical-Quantum Hybrid and Transfer Learning Technique</h3>
+        <p class="paper__venue">Journal of Soft Computing and Data Mining · Vol. 6 No. 2 (2025)</p>
+        <div class="paper__nums">
+          <div><b>98.46%</b><span>hybrid model accuracy</span></div>
+          <div><b>94.6%</b><span>transfer learning baseline</span></div>
+          <div><b>ResNet50 + VQC</b><span>breast ultrasound images</span></div>
+        </div>
+        <a class="btn" href="https://journal.uthm.edu.my/index.php/jscdm/article/view/22061" target="_blank" rel="noopener">read_paper ↗</a>
+      </article>
+    </section>
+
+    <!-- STACK -->
+    <section class="wrap sec" id="stack">
+      <h2 class="h"><small>04</small>STACK</h2>
+      <div class="stack">
+        <div class="stack__group">
+          <h3>// networking &amp; security</h3>
+          <div class="tools">
+            <span><img src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="" loading="lazy">Cisco IOS</span>
+            <span><img src="https://cdn.simpleicons.org/cisco/049FD9" alt="" loading="lazy">Packet Tracer</span>
+            <span><img src="assets/nmap.svg" alt="" loading="lazy">Nmap</span>
+            <span><img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="" loading="lazy">Wireshark</span>
+            <span><img src="https://cdn.simpleicons.org/metasploit/2596CD" alt="" loading="lazy">Metasploit</span>
+            <span><img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="" loading="lazy">Kali Linux</span>
           </div>
         </div>
-
-
-        <div class="cards-grid">
-          <article class="card accent-orange">
-            <h4>Data Analytics</h4>
-            <p>From raw data to clear decisions — dashboards, KPIs, and drill-downs that make patterns impossible to
-              ignore.</p>
-          </article>
-          <article class="card accent-lime">
-            <h4>AI Engineering</h4>
-            <p>Building and deploying LLM-powered apps, NLP pipelines, and intelligent systems that solve real problems
-              in real workflows.</p>
-          </article>
-          <article class="card accent-blue">
-            <h4>Data Engineering</h4>
-            <p>From messy data to reliable pipelines — ETL, data pipelines, and systems that keep insights flowing.</p>
-          </article>
-          <article class="card accent-orange">
-            <h4>Networking & Cloud Security</h4>
-            <p>VLANs, routing, ACLs, NAT and device hardening, plus scanning and traffic analysis in my own lab.</p>
-          </article>
-        </div>
-      </section>
-
-
-      <!-- EXPERIENCE -->
-      <section id="experience" class="section">
-        <p class="eyebrow">WORK</p>
-        <h2 class="section-title">EXPERIENCE</h2>
-        <ol class="timeline">
-          <li class="timeline-item">
-            <div class="time">Apr — Jun 2026</div>
-            <div class="tl-body">
-              <h4>Data Management Intern</h4>
-              <div style="font-style: italic; color: var(--muted); margin-top: 4px; margin-bottom: 8px;">Wakf Commissioners of Kenya</div>
-              <ul class="tl-points">
-                <li>Digitised physical records into structured databases, making them faster to find and use.</li>
-                <li>Maintained institutional data to keep it accurate and compliant with record-keeping standards.</li>
-                <li>Produced analytical reports to support departmental decisions.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <div class="time">2025 — 2026</div>
-            <div class="tl-body">
-              <h4>Artificial Intelligence Intern</h4>
-              <div style="font-style: italic; color: var(--muted); margin-top: 4px; margin-bottom: 8px;">Teleperformance Malaysia</div>
-              <ul class="tl-points">
-                <li>Built business workflows with Power Automate, Office Scripts and Python, reducing manual work for client departments.</li>
-                <li>Developed and fine-tuned AI agents and connected them to department ERP systems.</li>
-                <li>Worked with stakeholders to turn business requirements into AI-driven solutions.</li>
-              </ul>
-            </div>
-          </li>
-
-        </ol>
-      </section>
-
-
-
-
-
-      <!-- PROJECTS -->
-      <section id="projects" class="section">
-        <p class="eyebrow">RECENT</p>
-        <h2 class="section-title">PROJECTS</h2>
-        <ul class="proj-list">
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="Networking and Security Labs cover" src="assets/networking.svg" />
-            </div>
-            <div class="proj-meta">
-              <h4>Networking & Security Labs</h4>
-              <p>Documented labs: VLANs, OSPF, ACLs, NAT, SSH hardening, Nmap and Wireshark.</p>
-            </div>
-          </li>
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="QuantBench cover" src="assets/quantbench.svg" />
-            </div>
-            <div class="proj-meta">
-              <h4>QuantBench</h4>
-              <p>Research workbench to generate, backtest and track quantitative trading signals.</p>
-            </div>
-          </li>
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="Automated Data Entry System cover" src="assets/qaf.webp" />
-            </div>
-            <div class="proj-meta">
-              <h4>Automated Data Entry System</h4>
-              <p>Streamlined data automation fetching from Excel to client platforms.</p>
-            </div>
-          </li>
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="European Real Estate Market Dashboard cover" src="assets/realEstate.webp" />
-            </div>
-            <div class="proj-meta">
-              <h4>European Real Estate Market Dashboard</h4>
-              <p>Multi-page Power BI dashboard providing strategic insights and predictive analysis.</p>
-            </div>
-          </li>
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="Mahaba Entreprises Sales Dashboard cover" src="assets/dashboard.webp" />
-            </div>
-            <div class="proj-meta">
-              <h4>Sales Performance Dashboard</h4>
-              <p>A comprehensive Power BI dashboard for tracking retail sales performance.</p>
-            </div>
-          </li>
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="RasaVision cover" src="assets/malaysianFood.webp" />
-            </div>
-            <div class="proj-meta">
-              <h4>RasaVision: Malaysian Food Recognition System</h4>
-              <p>Intelligent food recognition using YOLO and Deep Learning.</p>
-            </div>
-          </li>
-          <li class="proj-item">
-            <div class="proj-thumb" aria-hidden="true">
-              <img loading="lazy" decoding="async" alt="Watchify AI Movie Recommendation cover" src="assets/movieRec.webp" />
-            </div>
-            <div class="proj-meta">
-              <h4>Watchify - AI Movie Recommendation System</h4>
-              <p>Intelligent content recommendation using machine learning and cosine similarity.</p>
-            </div>
-          </li>
-        </ul>
-      </section>
-
-
-      <!-- EDUCATION -->
-      <section id="education" class="section">
-        <p class="eyebrow">ACADEMIC</p>
-        <h2 class="section-title">EDUCATION</h2>
-        <ol class="timeline">
-          <li class="timeline-item">
-            <div class="time">2023 — 2026</div>
-            <div class="tl-body">
-              <h4>Bachelor of Computer Science(Data Science)</h4>
-              <p>Albukhary International University</p>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <div class="time">2017 — 2021</div>
-            <div class="tl-body">
-              <h4>High School Certificate</h4>
-              <p>Kwale High School</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-
-      <!-- CERTIFICATIONS -->
-      <section id="certifications" class="section" hidden>
-        <p class="eyebrow">CREDENTIALS</p>
-        <h2 class="section-title">CERTIFICATIONS</h2>
-        <ol class="timeline">
-          <li class="timeline-item">
-            <div class="time">20XX</div>
-            <div class="tl-body">
-              <h4>[Certification Name]</h4>
-              <p>[Issuing Organization]</p>
-              <p style="font-size: 0.85rem; margin-top: 4px; color: var(--text);">Credential ID: <span
-                  style="font-family: monospace;">ABC-12345-XYZ</span></p>
-              <a href="#"
-                style="display: inline-block; margin-top: 6px; font-size: 0.85rem; color: var(--accent); text-decoration: none;">View
-                Credential ↗</a>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-
-      <!-- PUBLICATIONS -->
-      <section id="publications" class="section">
-        <p class="eyebrow">RESEARCH</p>
-        <h2 class="section-title">PUBLICATIONS</h2>
-        <ol class="timeline">
-          <li class="timeline-item">
-            <div class="time">Dec 2025</div>
-            <div class="tl-body">
-              <h4>Enhancing Diagnostic Accuracy for Breast Cancer Using Classical-Quantum Hybrid and Transfer Learning Technique</h4>
-              <p><em>Journal of Soft Computing and Data Mining</em>, Vol. 6 No. 2 (2025). Co-author.</p>
-              <p>Hybrid ResNet50 and variational quantum circuit model on breast ultrasound images: 98.46% accuracy, against 94.6% for standard transfer learning.</p>
-              <a href="https://journal.uthm.edu.my/index.php/jscdm/article/view/22061" target="_blank" rel="noopener" class="text-link">Read paper ↗</a>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-
-
-      <!-- TOOLS -->
-      <section id="tools" class="section">
-        <p class="eyebrow">STACK</p>
-        <h2 class="section-title">TOOLS & LANGUAGES</h2>
-        <div class="tools-grid">
-          <!-- Networking & Security -->
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="Cisco IOS / Packet Tracer"></div>
-            <span>Cisco IOS / Packet Tracer</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/nmap.svg" alt="Nmap"></div>
-            <span>Nmap</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark"></div>
-            <span>Wireshark</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/metasploit/2596CD" alt="Metasploit"></div>
-            <span>Metasploit</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux"></div>
-            <span>Kali Linux</span>
-          </div>
-
-          <!-- Cloud & Infrastructure -->
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=aws" alt="AWS"></div>
-            <span>AWS</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=azure" alt="Azure"></div>
-            <span>Azure</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=linux" alt="Linux"></div>
-            <span>Linux</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="https://skillicons.dev/icons?i=docker" alt="Docker"></div>
-            <span>Docker</span>
-          </div>
-
-          <!-- Automation -->
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/power_automate.webp" alt="Power Automate"></div>
-            <span>Power Automate</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/uipath.webp" alt="UiPath"></div>
-            <span>UiPath</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon">
-              <img loading="lazy" decoding="async" src="assets/excel.webp" alt="Microsoft Excel">
-            </div>
-            <span>Microsoft Excel</span>
-          </div>
-
-          <!-- Web & Languages -->
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/javascript.webp" alt="JavaScript"></div>
-            <span>JavaScript</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
-                <polyline points="16 18 22 12 16 6" />
-                <polyline points="8 6 2 12 8 18" />
-              </svg>
-            </div>
-            <span>HTML & CSS</span>
-          </div>
-
-          <!-- Data & AI -->
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/python_programming.webp" alt="Python"></div>
-            <span>Python</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/tensorflow_logo.webp" alt="TensorFlow"></div>
-            <span>TensorFlow</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/powebi.webp" alt="Power BI"></div>
-            <span>Power BI</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/r_programming.webp" alt="R Language"></div>
-            <span>R Language</span>
-          </div>
-          <div class="tool-card">
-            <div class="tool-icon"><img loading="lazy" decoding="async" src="assets/mysql.webp" alt="MySQL"></div>
-            <span>MySQL</span>
+        <div class="stack__group">
+          <h3>// cloud &amp; infrastructure</h3>
+          <div class="tools">
+            <span><img src="assets/icons/aws.svg" alt="" loading="lazy">AWS</span>
+            <span><img src="assets/icons/azure.svg" alt="" loading="lazy">Azure</span>
+            <span><img src="assets/icons/linux.svg" alt="" loading="lazy">Linux</span>
+            <span><img src="assets/icons/docker.svg" alt="" loading="lazy">Docker</span>
+            <span><img src="assets/icons/bash.svg" alt="" loading="lazy">Bash</span>
+            <span><img src="assets/icons/git.svg" alt="" loading="lazy">Git</span>
           </div>
         </div>
-      </section>
-
-
-      <section id="contact" class="section">
-        <p class="eyebrow">LET'S</p>
-        <h2 class="section-title">CONNECT</h2>
-        <form class="contact-form" aria-label="Contact form" action="https://formspree.io/f/xlgwejbq" method="POST">
-          <div class="grid">
-            <label> Name <input type="text" name="name" placeholder="your name" required></label>
-            <label> Email <input type="email" name="email" placeholder="mahaba@gmail.com" required></label>
+        <div class="stack__group">
+          <h3>// data &amp; ai</h3>
+          <div class="tools">
+            <span><img src="assets/python_programming.webp" alt="" loading="lazy">Python</span>
+            <span><img src="assets/tensorflow_logo.webp" alt="" loading="lazy">TensorFlow</span>
+            <span><img src="assets/icons/pytorch.svg" alt="" loading="lazy">PyTorch</span>
+            <span><img src="assets/mysql.webp" alt="" loading="lazy">MySQL</span>
+            <span><img src="assets/powebi.webp" alt="" loading="lazy">Power BI</span>
+            <span><img src="assets/r_programming.webp" alt="" loading="lazy">R</span>
           </div>
-          <label> Message <textarea rows="5" name="message" placeholder="How can I help?" required></textarea></label>
-          <button class="btn btn-primary" type="submit" id="send">Send</button>
+        </div>
+        <div class="stack__group">
+          <h3>// automation &amp; web</h3>
+          <div class="tools">
+            <span><img src="assets/power_automate.webp" alt="" loading="lazy">Power Automate</span>
+            <span><img src="assets/uipath.webp" alt="" loading="lazy">UiPath</span>
+            <span><img src="assets/excel.webp" alt="" loading="lazy">Excel</span>
+            <span><img src="assets/icons/fastapi.svg" alt="" loading="lazy">FastAPI</span>
+            <span><img src="assets/icons/react.svg" alt="" loading="lazy">React</span>
+            <span><img src="assets/javascript.webp" alt="" loading="lazy">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="wrap sec">
+      <h2 class="h"><small>05</small>EDUCATION</h2>
+      <ol class="tl">
+        <li><div class="tl__time">2023 – 2026</div><div class="tl__body"><h3>BSc Computer Science (Data Science)</h3><p class="tl__org">Albukhary International University, Malaysia</p></div></li>
+        <li><div class="tl__time">2017 – 2021</div><div class="tl__body"><h3>High School Certificate</h3><p class="tl__org">Kwale High School, Kenya</p></div></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="wrap sec" id="contact">
+      <h2 class="h"><small>06</small>CONTACT</h2>
+      <div class="contact">
+        <div class="contact__info">
+          <p class="lead">Open to MSc opportunities and to roles in data science, applied AI, networking and cloud security.</p>
+          <a class="clink" href="https://www.linkedin.com/in/mahaba-salim/" target="_blank" rel="noopener"><img src="assets/linkedin.svg" alt="">linkedin/mahaba-salim</a>
+          <a class="clink" href="https://github.com/mahaba254002" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/github/c9d6ea" alt="">github/mahaba254002</a>
+        </div>
+        <form class="form" action="https://formspree.io/f/xlgwejbq" method="POST" aria-label="Contact form">
+          <label>name<input type="text" name="name" placeholder="your name" required></label>
+          <label>email<input type="email" name="email" placeholder="you@company.com" required></label>
+          <label>message<textarea name="message" rows="5" placeholder="How can I help?" required></textarea></label>
+          <button class="btn btn--fill" type="submit">send_message()</button>
         </form>
-        <p class="copyright">© <span id="year"></span> Bakari Salim Mahaba. All rights reserved.</p>
-      </section>
-    </main>
-  </div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="wrap foot">
+    <span>&gt; © <span id="year"></span> Bakari Salim Mahaba</span>
+  </footer>
 
-  <!-- Scroll to Top Button -->
-  <button id="scrollToTopBtn" class="scroll-top-btn" aria-label="Scroll to Top" hidden>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-      stroke-linejoin="round">
-      <polyline points="18 15 12 9 6 15"></polyline>
-    </svg>
-  </button>
-
-
-  <!-- Project Detail Modal -->
-  <div class="modal" id="modal-project-details" role="dialog" aria-modal="true" hidden>
-    <div class="modal__dialog modal__dialog--lg">
-      <div class="modal__body" style="position: relative;">
-        <button class="modal__close" data-modal-close aria-label="Close"
-          style="position: absolute; top: 16px; right: 16px; z-index: 10;">×</button>
-        <h3 id="proj-title-display" style="margin-bottom: 20px; font-size: 2rem; color: var(--text);">Project Title</h3>
-        <div class="proj-detail-grid">
-          <div class="proj-media">
-            <!-- Placeholder for video or image -->
-            <div class="video-placeholder" id="proj-video-container">
-              <span>Video Demo Loading...</span>
-            </div>
-          </div>
-          <div class="proj-info">
-            <h4
-              style="margin-top: 0; color: var(--accent); font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;">
-              Description</h4>
-            <p id="proj-desc-display" style="margin-bottom: 24px; color: var(--muted);">Project detailed description
-              goes here.</p>
-
-            <h4
-              style="color: var(--accent); font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px;">
-              Tools Used</h4>
-            <div id="proj-tags-display" class="tool-tags" style="margin-bottom: 24px;"></div>
-
-            <div id="proj-github-container">
-              <!-- Dynamically filled -->
-            </div>
-          </div>
-        </div>
+  <!-- Project modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal__box">
+      <button class="modal__x" id="mClose" aria-label="Close">×</button>
+      <div class="modal__media" id="mMedia"></div>
+      <div class="modal__info">
+        <p class="tag" id="mCat"></p>
+        <h3 id="mTitle"></h3>
+        <p id="mDesc"></p>
+        <div class="chips" id="mTags"></div>
+        <div id="mLinks"></div>
       </div>
     </div>
   </div>
 
-
-
-
-
-
-
-
-  <script src="beautify.js"></script>
+  <script src="cyber.js"></script>
 </body>
-
 </html>
