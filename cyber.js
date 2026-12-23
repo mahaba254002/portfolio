@@ -5,6 +5,13 @@
 
   // ---------- projects ----------
   const projects = [
+    { title: 'Skynet: School Management System', cat: 'data', status: 'ACTIVE',
+      img: 'assets/skynet.png',
+      short: 'Multi-tenant platform for schools, colleges and universities in Kenya.',
+      desc: 'A multi-tenant learning and school management system used by students, teachers, institution admins and platform admins, each with role-checked access on the server. It covers classes and staff, attendance with timetable-aware lateness rules, marks, grading and marksheets, coursework, quizzes and file submissions, parent SMS through Africa\'s Talking, and M-Pesa subscription billing. React frontend on Cloudflare Workers, FastAPI on Render, PostgreSQL on Neon, files on Cloudflare R2.',
+      tags: ['React', 'FastAPI', 'PostgreSQL', 'Cloudflare', 'M-Pesa'],
+      live: 'https://skynet.mahaba955.workers.dev/',
+      github: 'https://github.com/mahaba254002/Learning-Management-System' },
     { title: 'Networking & Security Labs', cat: 'security', status: 'ACTIVE',
       img: 'assets/networking.svg',
       short: 'Documented labs: VLANs, OSPF, ACLs, NAT, SSH hardening, Nmap and Wireshark.',
@@ -92,6 +99,7 @@
     $('#mDesc').textContent = p.desc;
     const t = $('#mTags'); t.replaceChildren(...p.tags.map(x => el('span', '', x)));
     const l = $('#mLinks'); l.replaceChildren();
+    if (p.live) { const a = el('a', 'btn btn--fill', 'open_live_site ↗'); a.href = p.live; a.target = '_blank'; a.rel = 'noopener'; l.append(a); }
     if (p.github) { const a = el('a', 'btn btn--fill', 'view_on_github ↗'); a.href = p.github; a.target = '_blank'; a.rel = 'noopener'; l.append(a); }
     modal.hidden = false; document.body.style.overflow = 'hidden'; $('#mClose').focus();
   }
