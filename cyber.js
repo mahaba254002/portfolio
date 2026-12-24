@@ -184,5 +184,9 @@
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
+  const toTop = $('#toTop');
+  addEventListener('scroll', () => { toTop.hidden = scrollY < 600; }, { passive: true });
+  toTop.addEventListener('click', () => scrollTo({ top: 0 }));
+
   $('#year').textContent = new Date().getFullYear();
 })();
