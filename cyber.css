@@ -221,6 +221,14 @@ h1 span{color:var(--cyan);display:block}
   .sec{padding:48px 20px}
   .wrap{padding-left:20px;padding-right:20px}
 }
+.life{columns:3;column-gap:16px}
+.life__item{display:block;width:100%;margin:0 0 16px;padding:0;border:1px solid var(--line);background:var(--panel);cursor:zoom-in;break-inside:avoid;transition:border-color .2s}
+.life__item:hover,.life__item:focus-visible{border-color:var(--cyan)}
+.life__item img{display:block;width:100%;height:auto}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:calc(100vh - 48px);border:1px solid var(--cyan)}
+.lb__close{position:absolute;top:16px;right:16px;width:44px;height:44px;border:1px solid var(--cyan);background:var(--panel);color:var(--cyan);font-size:22px;cursor:pointer}
+@media (max-width:900px){.life{columns:2}}
 .totop{position:fixed;right:24px;bottom:24px;z-index:40;width:44px;height:44px;border:1px solid var(--cyan);background:var(--panel);color:var(--cyan);font:600 18px 'JetBrains Mono',monospace;cursor:pointer;clip-path:var(--cut);transition:color .2s,background-color .2s}
 .totop:hover,.totop:focus-visible{background:var(--cyan);color:var(--bg)}
 .totop[hidden]{display:none}

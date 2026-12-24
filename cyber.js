@@ -184,6 +184,16 @@
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
+  const lb = $('#lb'), lbImg = $('#lbImg');
+  let lbFrom = null;
+  const lbShut = () => { lb.hidden = true; document.body.style.overflow = ''; if (lbFrom) lbFrom.focus(); };
+  document.querySelectorAll('.life__item').forEach(b => b.addEventListener('click', () => {
+    lbFrom = b; lbImg.src = b.dataset.full; lbImg.alt = b.querySelector('img').alt;
+    lb.hidden = false; document.body.style.overflow = 'hidden'; $('#lbClose').focus();
+  }));
+  lb.addEventListener('click', e => { if (e.target !== lbImg) lbShut(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) lbShut(); });
+
   const toTop = $('#toTop');
   addEventListener('scroll', () => { toTop.hidden = scrollY < 600; }, { passive: true });
   toTop.addEventListener('click', () => scrollTo({ top: 0 }));
