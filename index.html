@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/profilePhoto.webp">
-  <link rel="stylesheet" href="cyber.css?v=8">
+  <link rel="stylesheet" href="cyber.css?v=9">
 </head>
 
 <body>
@@ -52,6 +52,7 @@
         <a href="#projects">./projects</a>
         <a href="#research">./research</a>
         <a href="#stack">./stack</a>
+        <a href="#certificates">./certificates</a>
         <a href="#contact" class="nav__cta">./contact</a>
         <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Switch theme">
           <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
@@ -247,9 +248,12 @@
     <!-- CERTIFICATES -->
     <section class="wrap sec" id="certificates">
       <h2 class="h"><small>06</small>CERTIFICATES</h2>
+      <!-- Each card links to its proof. href can be a badge or verification URL,
+           or a PDF kept in assets/certificates/ (for example assets/certificates/my-cert.pdf).
+           The button text is set automatically from the link type. -->
       <div class="focus certs">
-        <article class="fcard cert"><p class="cert__tag">MACHINE LEARNING</p><h3>AWS Academy Graduate: Machine Learning Foundations</h3><p>Amazon Web Services · 2024</p></article>
-        <article class="fcard cert"><p class="cert__tag">DATA ANALYTICS</p><h3>Data Analysis and Visualization with Power BI</h3><p>Coursera · 2024</p></article>
+        <a class="fcard cert" href="https://www.credly.com/badges/ed989beb-b28b-4ae9-84bd-442e7cc7e00b/public_url" target="_blank" rel="noopener"><p class="cert__tag">MACHINE LEARNING</p><h3>AWS Academy Graduate: Machine Learning Foundations</h3><p>Amazon Web Services · 2024</p><span class="cert__go"></span></a>
+        <a class="fcard cert" href="https://www.coursera.org/account/accomplishments/verify/GQ3787MPBD28" target="_blank" rel="noopener"><p class="cert__tag">DATA ANALYTICS</p><h3>Data Analysis and Visualization with Power BI</h3><p>Coursera · 2024</p><span class="cert__go"></span></a>
       </div>
     </section>
 
@@ -293,6 +297,6 @@
 
   <button class="totop" id="toTop" aria-label="Back to top" hidden>↑</button>
 
-  <script src="cyber.js?v=11"></script>
+  <script src="cyber.js?v=12"></script>
 </body>
 </html>

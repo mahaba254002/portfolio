@@ -36,13 +36,6 @@
       desc: 'A cross-country machine learning pipeline that predicts loan default in African micro-lending markets, built for a Zindi competition. It handles extreme class imbalance and uses more than 40 engineered features covering repayment timing, loan finances and macroeconomic conditions, with LightGBM and XGBoost models.',
       tags: ['LightGBM', 'XGBoost', 'scikit-learn', 'Feature Engineering'],
       github: 'https://github.com/mahaba254002/African-Credit-Scoring' },
-    { title: 'Funded Masters Finder', cat: 'data', status: 'ACTIVE',
-      img: 'assets/scholarships.svg',
-      short: 'Searchable directory of fully funded master\'s scholarships open to Kenyan applicants.',
-      desc: 'A single-page directory of more than 120 fully funded master\'s scholarships for the 2027 intake. Each entry shows the deadline, what the award covers, the English test rule and the official link, with filters by region, country, funder and status and a deadline timeline.',
-      tags: ['JavaScript', 'HTML', 'CSS'],
-      live: 'https://mahaba254002.github.io/scholarships/',
-      github: 'https://github.com/mahaba254002/scholarships' },
     { title: 'RasaVision: Malaysian Food Recognition', cat: 'ai', status: 'DONE',
       img: 'assets/malaysianFood.webp', video: 'assets/Demo_Malaysian_Food_Detection.mp4',
       short: 'Recognises 17 traditional Malaysian dishes in real time with YOLO.',
@@ -73,6 +66,15 @@
       tags: ['Power BI', 'DAX', 'Power Query', 'Star Schema'],
       github: 'https://github.com/mahaba254002/Sales-Dashboard-Power-BI' },
   ];
+  // certificates: label each card by where its link goes (badge page or PDF file)
+  document.querySelectorAll('a.cert').forEach(a => {
+    const pdf = /\.pdf($|[?#])/i.test(a.getAttribute('href'));
+    if (pdf) a.type = 'application/pdf';
+    const go = a.querySelector('.cert__go');
+    if (go) go.textContent = pdf ? 'view_certificate.pdf ↗' : /credly\.com/.test(a.href) ? 'view_badge ↗' : 'verify_certificate ↗';
+    a.setAttribute('aria-label', a.querySelector('h3').textContent + (pdf ? ' (opens PDF certificate)' : ' (opens verification page)'));
+  });
+
   const catName = { security: 'networking & security', ai: 'ai & ml', data: 'data & bi' };
 
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
